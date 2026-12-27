@@ -29,7 +29,8 @@ libraries, GUI experiments and desktop tooling.
 - [action_view.cr](https://github.com/OrelSokolov/action_view.cr) [![CI](https://github.com/OrelSokolov/action_view.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_view.cr/actions/workflows/ci.yml) — ActionView 8.1.4: ERB, layouts/partials, FormBuilder, Vite integration
 - [action_mailer.cr](https://github.com/OrelSokolov/action_mailer.cr) [![CI](https://github.com/OrelSokolov/action_mailer.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_mailer.cr/actions/workflows/ci.yml) — ActionMailer 8.1.4 + a minimal `mail`-gem port (MIME, SMTP)
 - [action_cable.cr](https://github.com/OrelSokolov/action_cable.cr) [![CI](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml) — ActionCable port
-- [action_mailbox.cr](https://github.com/OrelSokolov/action_mailbox.cr) / [action_text.cr](https://github.com/OrelSokolov/action_text.cr) — ActionMailbox / ActionText ports
+- [action_mailbox.cr](https://github.com/OrelSokolov/action_mailbox.cr) [![CI](https://github.com/OrelSokolov/action_mailbox.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_mailbox.cr/actions/workflows/ci.yml) — ActionMailbox port
+- [action_text.cr](https://github.com/OrelSokolov/action_text.cr) [![CI](https://github.com/OrelSokolov/action_text.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_text.cr/actions/workflows/ci.yml) — ActionText 8.1.4: `has_rich_text`, Content pipeline, safe-list sanitizer, `trix-content` render
 - [active_storage.cr](https://github.com/OrelSokolov/active_storage.cr) — ActiveStorage port
 - [active_backup.cr](https://github.com/OrelSokolov/active_backup.cr) [![CI](https://github.com/OrelSokolov/active_backup.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/active_backup.cr/actions/workflows/ci.yml) — backup layer for the stack
 - [importmap.cr](https://github.com/OrelSokolov/importmap.cr) [![CI](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml) — importmap-rails 2.2.3 (pin DSL + tag helpers)
@@ -56,18 +57,18 @@ libraries, GUI experiments and desktop tooling.
 **Auth & authorization**
 
 - [devise.cr](https://github.com/OrelSokolov/devise.cr) — Devise 4.9.4: all model modules, controllers/routes, mailer, OmniAuth, JWT
-- [devise_i18n.cr](https://github.com/OrelSokolov/devise_i18n.cr) — devise-i18n 1.16.1: 73 community locales
+- [devise_i18n.cr](https://github.com/OrelSokolov/devise_i18n.cr) [![CI](https://github.com/OrelSokolov/devise_i18n.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/devise_i18n.cr/actions/workflows/ci.yml) — devise-i18n 1.16.1: 73 community locales
 - [cancancan.cr](https://github.com/OrelSokolov/cancancan.cr) [![CI](https://github.com/OrelSokolov/cancancan.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/cancancan.cr/actions/workflows/ci.yml) — CanCanCan 3.6.1 abilities + `accessible_by` scope extraction
-- [rolify.cr](https://github.com/OrelSokolov/rolify.cr) — rolify 6.0.1 role management
+- [rolify.cr](https://github.com/OrelSokolov/rolify.cr) [![CI](https://github.com/OrelSokolov/rolify.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rolify.cr/actions/workflows/ci.yml) — rolify 6.0.1 role management
 
 **Testing**
 
-- [factory_bot.cr](https://github.com/OrelSokolov/factory_bot.cr) — factory_bot 6.5.6 fixtures
+- [factory_bot.cr](https://github.com/OrelSokolov/factory_bot.cr) [![CI](https://github.com/OrelSokolov/factory_bot.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/factory_bot.cr/actions/workflows/ci.yml) — factory_bot 6.5.6 fixtures
 - [capybara.cr](https://github.com/OrelSokolov/capybara.cr) — Capybara 3.40 system testing on a homegrown CDP client
 
 **More Rails-ecosystem gems**
 
-- [rails_settings_cached.cr](https://github.com/OrelSokolov/rails_settings_cached.cr) — rails-settings-cached 2.9.5 (Psych-compatible YAML storage)
+- [rails_settings_cached.cr](https://github.com/OrelSokolov/rails_settings_cached.cr) [![CI](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml) — rails-settings-cached 2.9.5 (Psych-compatible YAML storage)
 - [will_paginate.cr](https://github.com/OrelSokolov/will_paginate.cr) — will_paginate 4.0.1
 - [counted](https://github.com/OrelSokolov/counted) — fast PostgreSQL COUNT for Ruby on Rails on big tables
 
