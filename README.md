@@ -68,7 +68,7 @@ libraries, GUI experiments and desktop tooling.
 
 **More Rails-ecosystem gems**
 
-- [rails_settings_cached.cr](https://github.com/OrelSokolov/rails_settings_cached.cr) [![CI](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml) — rails-settings-cached 2.9.5 (Psych-compatible YAML storage)
+- [rails_settings_cached.cr](https://github.com/OrelSokolov/rails_settings_cached.cr) [![CI](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml) [![Release](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/release.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/release.yml) — rails-settings-cached 2.9.5 (Psych-compatible YAML storage)
 - [will_paginate.cr](https://github.com/OrelSokolov/will_paginate.cr) — will_paginate 4.0.1
 - [counted](https://github.com/OrelSokolov/counted) — fast PostgreSQL COUNT for Ruby on Rails on big tables
 
@@ -89,7 +89,7 @@ libraries, GUI experiments and desktop tooling.
 
 - [highlight.cr](https://github.com/OrelSokolov/highlight.cr) [![CI](https://github.com/OrelSokolov/highlight.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/highlight.cr/actions/workflows/ci.yml) — highlight.js 11.12.0, byte-identical HTML output
 - [rqrcode.cr](https://github.com/OrelSokolov/rqrcode.cr) — rqrcode 2.2.0: QR encoding + HTML/ANSI/SVG/PNG
-- [net_ssh.cr](https://github.com/OrelSokolov/net_ssh.cr) [![CI](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml) — net-ssh 7.3 API over libssh2 + sshkey + bcrypt_pbkdf
+- [net_ssh.cr](https://github.com/OrelSokolov/net_ssh.cr) [![CI](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml) [![Release](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/release.yml/badge.svg)](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/release.yml) — net-ssh 7.3 API over libssh2 + sshkey + bcrypt_pbkdf
 - [tron.cr](https://github.com/OrelSokolov/tron.cr) [![CI](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml) — tron.rb 1.2.4: TRON crypto core, TronGrid client, Solidity ABI, protobuf
 - [os.cr](https://github.com/OrelSokolov/os) — port of the Ruby `os` gem (same API)
 - [uname](https://github.com/OrelSokolov/uname) — uname access for Crystal, naive implementation
@@ -106,7 +106,7 @@ libraries, GUI experiments and desktop tooling.
 - [kodkod](https://github.com/OrelSokolov/kodkod) [![Build](https://github.com/OrelSokolov/kodkod/actions/workflows/build.yml/badge.svg)](https://github.com/OrelSokolov/kodkod/actions/workflows/build.yml) — tiny GUI code editor with syntax highlight, Windows, Mac, Linux
 - [mdview](https://github.com/OrelSokolov/mdview) — GUI Markdown viewer (Bun + Webview), naive Markdown implementation
 - [sysinfo.cr](https://github.com/OrelSokolov/sysinfo.cr) [![CI](https://github.com/OrelSokolov/sysinfo.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/sysinfo.cr/actions/workflows/ci.yml) — system info for Crystal: RAM, CPU, NETWORK, VRAM
-- [serverx.cr](https://github.com/OrelSokolov/serverx.cr) [![CI](https://github.com/OrelSokolov/serverx.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/serverx.cr/actions/workflows/ci.yml) — high-performance HTTP/1.1 web server in Crystal, designed on nginx ideas with ZeroCopy
+- [serverx.cr](https://github.com/OrelSokolov/serverx.cr) [![CI](https://github.com/OrelSokolov/serverx.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/serverx.cr/actions/workflows/ci.yml) [![Release](https://github.com/OrelSokolov/serverx.cr/actions/workflows/release.yml/badge.svg)](https://github.com/OrelSokolov/serverx.cr/actions/workflows/release.yml) — high-performance HTTP/1.1 web server in Crystal, designed on nginx ideas with ZeroCopy
 - [cedar-folder-size-analyzer](https://github.com/OrelSokolov/cedar-folder-size-analyzer) — folder size analyzer for Windows & Ubuntu (Rust)
 - [bitlocker-detector](https://github.com/OrelSokolov/bitlocker-detector) — detect BitLocker sections on HDD/SSD (Rust), experimental
 - [deepseek-history-viewer](https://github.com/OrelSokolov/deepseek-history-viewer) — viewer & search over DeepSeek chat history (Rust); a handy 2025 utility for browsing AI conversations and a hobby project
