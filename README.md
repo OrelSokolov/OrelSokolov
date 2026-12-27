@@ -28,14 +28,18 @@ libraries, GUI experiments and desktop tooling.
 - [action_pack.cr](https://github.com/OrelSokolov/action_pack.cr) [![CI](https://github.com/OrelSokolov/action_pack.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_pack.cr/actions/workflows/ci.yml) — ActionPack 8.1.4: controllers, routing, strong params, cookies/CSRF, HTTP caching, Live/SSE streaming
 - [action_view.cr](https://github.com/OrelSokolov/action_view.cr) [![CI](https://github.com/OrelSokolov/action_view.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_view.cr/actions/workflows/ci.yml) — ActionView 8.1.4: ERB, layouts/partials, FormBuilder, Vite integration
 - [action_mailer.cr](https://github.com/OrelSokolov/action_mailer.cr) [![CI](https://github.com/OrelSokolov/action_mailer.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_mailer.cr/actions/workflows/ci.yml) — ActionMailer 8.1.4 + a minimal `mail`-gem port (MIME, SMTP)
-- [action_cable.cr](https://github.com/OrelSokolov/action_cable.cr) — ActionCable port
+- [action_cable.cr](https://github.com/OrelSokolov/action_cable.cr) [![CI](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml) — ActionCable port
 - [action_mailbox.cr](https://github.com/OrelSokolov/action_mailbox.cr) / [action_text.cr](https://github.com/OrelSokolov/action_text.cr) — ActionMailbox / ActionText ports
 - [active_storage.cr](https://github.com/OrelSokolov/active_storage.cr) — ActiveStorage port
 - [active_backup.cr](https://github.com/OrelSokolov/active_backup.cr) — backup layer for the stack
-- [importmap.cr](https://github.com/OrelSokolov/importmap.cr) — importmap-rails 2.2.3 (pin DSL + tag helpers)
+- [importmap.cr](https://github.com/OrelSokolov/importmap.cr) [![CI](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml) — importmap-rails 2.2.3 (pin DSL + tag helpers)
 - [jbuilder.cr](https://github.com/OrelSokolov/jbuilder.cr) [![CI](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml) — jbuilder 2.14.1 JSON builder + view integration
 - [turbo.cr](https://github.com/OrelSokolov/turbo.cr) — Hotwire Turbo layer, speaks the Rails Turbo protocol
 - [live_view.cr](https://github.com/OrelSokolov/live_view.cr) — Phoenix LiveView layer
+
+## 📦 carat — package manager for Crystal
+
+- [carat.cr](https://github.com/OrelSokolov/carat.cr) [![CI](https://github.com/OrelSokolov/carat.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/carat.cr/actions/workflows/ci.yml) — RubyGems-style package manager for Crystal shards: prebuilt binaries, system-wide install, desktop launchers, daemon deploy
 
 ## 🤖 AI Agents
 
@@ -53,7 +57,7 @@ libraries, GUI experiments and desktop tooling.
 
 - [devise.cr](https://github.com/OrelSokolov/devise.cr) — Devise 4.9.4: all model modules, controllers/routes, mailer, OmniAuth, JWT
 - [devise_i18n.cr](https://github.com/OrelSokolov/devise_i18n.cr) — devise-i18n 1.16.1: 73 community locales
-- [cancancan.cr](https://github.com/OrelSokolov/cancancan.cr) — CanCanCan 3.6.1 abilities + `accessible_by` scope extraction
+- [cancancan.cr](https://github.com/OrelSokolov/cancancan.cr) [![CI](https://github.com/OrelSokolov/cancancan.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/cancancan.cr/actions/workflows/ci.yml) — CanCanCan 3.6.1 abilities + `accessible_by` scope extraction
 - [rolify.cr](https://github.com/OrelSokolov/rolify.cr) — rolify 6.0.1 role management
 
 **Testing**
@@ -85,7 +89,7 @@ libraries, GUI experiments and desktop tooling.
 - [highlight.cr](https://github.com/OrelSokolov/highlight.cr) — highlight.js 11.12.0, byte-identical HTML output
 - [rqrcode.cr](https://github.com/OrelSokolov/rqrcode.cr) — rqrcode 2.2.0: QR encoding + HTML/ANSI/SVG/PNG
 - [net_ssh.cr](https://github.com/OrelSokolov/net_ssh.cr) — net-ssh 7.3 API over libssh2 + sshkey + bcrypt_pbkdf
-- [tron.cr](https://github.com/OrelSokolov/tron.cr) — tron.rb 1.2.4: TRON crypto core, TronGrid client, Solidity ABI, protobuf
+- [tron.cr](https://github.com/OrelSokolov/tron.cr) [![CI](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml) — tron.rb 1.2.4: TRON crypto core, TronGrid client, Solidity ABI, protobuf
 - [os.cr](https://github.com/OrelSokolov/os) — port of the Ruby `os` gem (same API)
 - [uname](https://github.com/OrelSokolov/uname) — uname access for Crystal, naive implementation
 - [ruby-try](https://github.com/OrelSokolov/ruby-try) — Rails `try()` for plain Ruby, extended with `try?()` — 130k downloads on RubyGems since 2014
