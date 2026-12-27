@@ -23,17 +23,17 @@ libraries, GUI experiments and desktop tooling.
 **Framework core**
 
 - [crails](https://github.com/OrelSokolov/crails) — CRails: Ruby on Rails framework implemented on Crystal with a few differences
-- [active_support.cr](https://github.com/OrelSokolov/active_support.cr) — ActiveSupport 8.1.4: core_ext, Duration, Inflector, Concern, Notifications, cache stores, I18n, TimeWithZone
+- [active_support.cr](https://github.com/OrelSokolov/active_support.cr) [![CI](https://github.com/OrelSokolov/active_support.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/active_support.cr/actions/workflows/ci.yml) — ActiveSupport 8.1.4: core_ext, Duration, Inflector, Concern, Notifications, cache stores, I18n, TimeWithZone
 - [active_record.cr](https://github.com/OrelSokolov/active_record.cr) — ActiveRecord 8.1.4 for PostgreSQL: Relation, associations, validations, callbacks, transactions, migrations, encryption
-- [action_pack.cr](https://github.com/OrelSokolov/action_pack.cr) — ActionPack 8.1.4: controllers, routing, strong params, cookies/CSRF, HTTP caching, Live/SSE streaming
-- [action_view.cr](https://github.com/OrelSokolov/action_view.cr) — ActionView 8.1.4: ERB, layouts/partials, FormBuilder, Vite integration
-- [action_mailer.cr](https://github.com/OrelSokolov/action_mailer.cr) — ActionMailer 8.1.4 + a minimal `mail`-gem port (MIME, SMTP)
+- [action_pack.cr](https://github.com/OrelSokolov/action_pack.cr) [![CI](https://github.com/OrelSokolov/action_pack.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_pack.cr/actions/workflows/ci.yml) — ActionPack 8.1.4: controllers, routing, strong params, cookies/CSRF, HTTP caching, Live/SSE streaming
+- [action_view.cr](https://github.com/OrelSokolov/action_view.cr) [![CI](https://github.com/OrelSokolov/action_view.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_view.cr/actions/workflows/ci.yml) — ActionView 8.1.4: ERB, layouts/partials, FormBuilder, Vite integration
+- [action_mailer.cr](https://github.com/OrelSokolov/action_mailer.cr) [![CI](https://github.com/OrelSokolov/action_mailer.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_mailer.cr/actions/workflows/ci.yml) — ActionMailer 8.1.4 + a minimal `mail`-gem port (MIME, SMTP)
 - [action_cable.cr](https://github.com/OrelSokolov/action_cable.cr) — ActionCable port
 - [action_mailbox.cr](https://github.com/OrelSokolov/action_mailbox.cr) / [action_text.cr](https://github.com/OrelSokolov/action_text.cr) — ActionMailbox / ActionText ports
 - [active_storage.cr](https://github.com/OrelSokolov/active_storage.cr) — ActiveStorage port
 - [active_backup.cr](https://github.com/OrelSokolov/active_backup.cr) — backup layer for the stack
 - [importmap.cr](https://github.com/OrelSokolov/importmap.cr) — importmap-rails 2.2.3 (pin DSL + tag helpers)
-- [jbuilder.cr](https://github.com/OrelSokolov/jbuilder.cr) — jbuilder 2.14.1 JSON builder + view integration
+- [jbuilder.cr](https://github.com/OrelSokolov/jbuilder.cr) [![CI](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml) — jbuilder 2.14.1 JSON builder + view integration
 - [turbo.cr](https://github.com/OrelSokolov/turbo.cr) — Hotwire Turbo layer, speaks the Rails Turbo protocol
 - [live_view.cr](https://github.com/OrelSokolov/live_view.cr) — Phoenix LiveView layer
 
@@ -45,7 +45,7 @@ libraries, GUI experiments and desktop tooling.
 
 **Jobs & queues**
 
-- [kiq.cr](https://github.com/OrelSokolov/kiq.cr) — Sidekiq 8.1.7 port with batches and DAG pipelines
+- [kiq.cr](https://github.com/OrelSokolov/kiq.cr) [![CI](https://github.com/OrelSokolov/kiq.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/kiq.cr/actions/workflows/ci.yml) — Sidekiq 8.1.7 port with batches and DAG pipelines
 - [sidekiq_dags.cr](https://github.com/OrelSokolov/sidekiq_dags.cr) — sidekiq-dags port (batches + DAG pipelines, SVG visualizer)
 - [active_job.cr](https://github.com/OrelSokolov/active_job.cr) — ActiveJob port with a solid_queue-style PG queue and Redis adapter
 
@@ -69,16 +69,16 @@ libraries, GUI experiments and desktop tooling.
 
 ## 🔗 FFI: other languages from Crystal
 
-- [pycall.cr](https://github.com/OrelSokolov/pycall.cr) — CPython from Crystal over libpython (port of the pycall gem)
+- [pycall.cr](https://github.com/OrelSokolov/pycall.cr) [![CI](https://github.com/OrelSokolov/pycall.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/pycall.cr/actions/workflows/ci.yml) — CPython from Crystal over libpython (port of the pycall gem)
 - [rubycall.cr](https://github.com/OrelSokolov/rubycall.cr) — MRI Ruby from Crystal over libruby
 - [rcall.cr](https://github.com/OrelSokolov/rcall.cr) — R from Crystal over libR (design stage)
 
 ## 📚 Ports of C libraries & formats
 
-- [freetype.cr](https://github.com/OrelSokolov/freetype.cr) — font rendering layer
+- [freetype.cr](https://github.com/OrelSokolov/freetype.cr) [![CI](https://github.com/OrelSokolov/freetype.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/freetype.cr/actions/workflows/ci.yml) — font rendering layer
 - [nanosvg.cr](https://github.com/OrelSokolov/nanosvg.cr) — 1:1 port of nanosvg
 - [brotli.cr](https://github.com/OrelSokolov/brotli.cr) — Brotli compressor for WOFF font rendering
-- [mathjax.cr](https://github.com/OrelSokolov/mathjax.cr) — LaTeX math → SVG rendering
+- [mathjax.cr](https://github.com/OrelSokolov/mathjax.cr) [![CI](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml) — LaTeX math → SVG rendering
 
 ## 💎 Ruby gem ports & bridges beyond Rails
 
@@ -90,17 +90,17 @@ libraries, GUI experiments and desktop tooling.
 - [uname](https://github.com/OrelSokolov/uname) — uname access for Crystal, naive implementation
 - [ruby-try](https://github.com/OrelSokolov/ruby-try) — Rails `try()` for plain Ruby, extended with `try?()` — 130k downloads on RubyGems since 2014
 - [crystalize](https://github.com/OrelSokolov/crystalize) — very naive Ruby → Crystal converter, an experiment from 2019, just a draft (before the AI era)
-- [icr.cr](https://github.com/OrelSokolov/icr.cr) — IRB-like REPL for Crystal (0.2 s response delay)
+- [icr.cr](https://github.com/OrelSokolov/icr.cr) [![CI](https://github.com/OrelSokolov/icr.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/icr.cr/actions/workflows/ci.yml) — IRB-like REPL for Crystal (0.2 s response delay)
 
 ## 🖥 GUI, terminal & desktop
 
 - [egui.cr](https://github.com/OrelSokolov/egui.cr) — cross-platform GUI for Windows, Mac, Linux, Android, iOS
-- [positron.cr](https://github.com/OrelSokolov/positron.cr) — cross-platform Crystal GUI framework (Linux/Windows/macOS), an Electron alternative built on WebKit
+- [positron.cr](https://github.com/OrelSokolov/positron.cr) [![CI](https://github.com/OrelSokolov/positron.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/positron.cr/actions/workflows/ci.yml) — cross-platform Crystal GUI framework (Linux/Windows/macOS), an Electron alternative built on WebKit
 - [h2term.cr](https://github.com/OrelSokolov/h2term.cr) — GUI terminal with sidebar (Crystal)
 - [h2term](https://github.com/OrelSokolov/h2term) — GUI terminal with sidebar (Rust implementation)
-- [kodkod](https://github.com/OrelSokolov/kodkod) — tiny GUI code editor with syntax highlight, Windows, Mac, Linux
+- [kodkod](https://github.com/OrelSokolov/kodkod) [![Build](https://github.com/OrelSokolov/kodkod/actions/workflows/build.yml/badge.svg)](https://github.com/OrelSokolov/kodkod/actions/workflows/build.yml) — tiny GUI code editor with syntax highlight, Windows, Mac, Linux
 - [mdview](https://github.com/OrelSokolov/mdview) — GUI Markdown viewer (Bun + Webview), naive Markdown implementation
-- [sysinfo.cr](https://github.com/OrelSokolov/sysinfo.cr) — system info for Crystal: RAM, CPU, NETWORK, VRAM
+- [sysinfo.cr](https://github.com/OrelSokolov/sysinfo.cr) [![CI](https://github.com/OrelSokolov/sysinfo.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/sysinfo.cr/actions/workflows/ci.yml) — system info for Crystal: RAM, CPU, NETWORK, VRAM
 - [serverx.cr](https://github.com/OrelSokolov/serverx.cr) — high-performance HTTP/1.1 web server in Crystal, designed on nginx ideas with ZeroCopy
 - [cedar-folder-size-analyzer](https://github.com/OrelSokolov/cedar-folder-size-analyzer) — folder size analyzer for Windows & Ubuntu (Rust)
 - [bitlocker-detector](https://github.com/OrelSokolov/bitlocker-detector) — detect BitLocker sections on HDD/SSD (Rust), experimental
@@ -120,7 +120,7 @@ libraries, GUI experiments and desktop tooling.
 - [sshface](https://github.com/OrelSokolov/sshface) — simple SSH identity changer (Ruby)
 - [ocra2](https://github.com/OrelSokolov/ocra2) — (Ruby)
 - [action_bot.cr](https://github.com/OrelSokolov/action_bot.cr) — (Crystal)
-- [crossbuild](https://github.com/OrelSokolov/crossbuild) / [crosspack](https://github.com/OrelSokolov/crosspack) — cross-building helpers
+- [crossbuild](https://github.com/OrelSokolov/crossbuild) / [crosspack](https://github.com/OrelSokolov/crosspack) [![CI](https://github.com/OrelSokolov/crosspack/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/crosspack/actions/workflows/ci.yml) — cross-building helpers
 
 ## 🍴 Forks I keep an eye on
 
