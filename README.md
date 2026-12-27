@@ -36,7 +36,7 @@ libraries, GUI experiments and desktop tooling.
 - [importmap.cr](https://github.com/OrelSokolov/importmap.cr) [![CI](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml) — importmap-rails 2.2.3 (pin DSL + tag helpers)
 - [jbuilder.cr](https://github.com/OrelSokolov/jbuilder.cr) [![CI](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml) — jbuilder 2.14.1 JSON builder + view integration
 - [turbo.cr](https://github.com/OrelSokolov/turbo.cr) [![CI](https://github.com/OrelSokolov/turbo.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/turbo.cr/actions/workflows/ci.yml) — Hotwire Turbo layer, speaks the Rails Turbo protocol
-- [live_view.cr](https://github.com/OrelSokolov/live_view.cr) — Phoenix LiveView layer
+- [live_view.cr](https://github.com/OrelSokolov/live_view.cr) [![CI](https://github.com/OrelSokolov/live_view.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/live_view.cr/actions/workflows/ci.yml) — Phoenix LiveView layer
 
 ## 📦 carat — package manager for Crystal
 
@@ -51,7 +51,7 @@ libraries, GUI experiments and desktop tooling.
 **Jobs & queues**
 
 - [kiq.cr](https://github.com/OrelSokolov/kiq.cr) [![CI](https://github.com/OrelSokolov/kiq.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/kiq.cr/actions/workflows/ci.yml) — Sidekiq 8.1.7 port with batches and DAG pipelines
-- [sidekiq_dags.cr](https://github.com/OrelSokolov/sidekiq_dags.cr) — sidekiq-dags port (batches + DAG pipelines, SVG visualizer)
+- [sidekiq_dags.cr](https://github.com/OrelSokolov/sidekiq_dags.cr) [![CI](https://github.com/OrelSokolov/sidekiq_dags.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/sidekiq_dags.cr/actions/workflows/ci.yml) — sidekiq-dags port (batches + DAG pipelines, SVG visualizer)
 - [active_job.cr](https://github.com/OrelSokolov/active_job.cr) — ActiveJob port with a solid_queue-style PG queue and Redis adapter
 
 **Auth & authorization**
@@ -87,9 +87,9 @@ libraries, GUI experiments and desktop tooling.
 
 ## 💎 Ruby gem ports & bridges beyond Rails
 
-- [highlight.cr](https://github.com/OrelSokolov/highlight.cr) — highlight.js 11.12.0, byte-identical HTML output
+- [highlight.cr](https://github.com/OrelSokolov/highlight.cr) [![CI](https://github.com/OrelSokolov/highlight.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/highlight.cr/actions/workflows/ci.yml) — highlight.js 11.12.0, byte-identical HTML output
 - [rqrcode.cr](https://github.com/OrelSokolov/rqrcode.cr) — rqrcode 2.2.0: QR encoding + HTML/ANSI/SVG/PNG
-- [net_ssh.cr](https://github.com/OrelSokolov/net_ssh.cr) — net-ssh 7.3 API over libssh2 + sshkey + bcrypt_pbkdf
+- [net_ssh.cr](https://github.com/OrelSokolov/net_ssh.cr) [![CI](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml) — net-ssh 7.3 API over libssh2 + sshkey + bcrypt_pbkdf
 - [tron.cr](https://github.com/OrelSokolov/tron.cr) [![CI](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml) — tron.rb 1.2.4: TRON crypto core, TronGrid client, Solidity ABI, protobuf
 - [os.cr](https://github.com/OrelSokolov/os) — port of the Ruby `os` gem (same API)
 - [uname](https://github.com/OrelSokolov/uname) — uname access for Crystal, naive implementation
