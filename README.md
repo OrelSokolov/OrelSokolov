@@ -22,7 +22,7 @@ libraries, GUI experiments and desktop tooling.
 
 **Framework core**
 
-- [crails](https://github.com/OrelSokolov/crails) — CRails: Ruby on Rails framework implemented on Crystal with a few differences
+- [crails](https://github.com/OrelSokolov/crails) [![CI](https://github.com/OrelSokolov/crails/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/crails/actions/workflows/ci.yml) — CRails: Ruby on Rails framework implemented on Crystal with a few differences
 - [active_support.cr](https://github.com/OrelSokolov/active_support.cr) [![CI](https://github.com/OrelSokolov/active_support.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/active_support.cr/actions/workflows/ci.yml) — ActiveSupport 8.1.4: core_ext, Duration, Inflector, Concern, Notifications, cache stores, I18n, TimeWithZone
 - [active_record.cr](https://github.com/OrelSokolov/active_record.cr) — ActiveRecord 8.1.4 for PostgreSQL: Relation, associations, validations, callbacks, transactions, migrations, encryption
 - [action_pack.cr](https://github.com/OrelSokolov/action_pack.cr) [![CI](https://github.com/OrelSokolov/action_pack.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_pack.cr/actions/workflows/ci.yml) — ActionPack 8.1.4: controllers, routing, strong params, cookies/CSRF, HTTP caching, Live/SSE streaming
@@ -31,10 +31,10 @@ libraries, GUI experiments and desktop tooling.
 - [action_cable.cr](https://github.com/OrelSokolov/action_cable.cr) [![CI](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml) — ActionCable port
 - [action_mailbox.cr](https://github.com/OrelSokolov/action_mailbox.cr) / [action_text.cr](https://github.com/OrelSokolov/action_text.cr) — ActionMailbox / ActionText ports
 - [active_storage.cr](https://github.com/OrelSokolov/active_storage.cr) — ActiveStorage port
-- [active_backup.cr](https://github.com/OrelSokolov/active_backup.cr) — backup layer for the stack
+- [active_backup.cr](https://github.com/OrelSokolov/active_backup.cr) [![CI](https://github.com/OrelSokolov/active_backup.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/active_backup.cr/actions/workflows/ci.yml) — backup layer for the stack
 - [importmap.cr](https://github.com/OrelSokolov/importmap.cr) [![CI](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml) — importmap-rails 2.2.3 (pin DSL + tag helpers)
 - [jbuilder.cr](https://github.com/OrelSokolov/jbuilder.cr) [![CI](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml) — jbuilder 2.14.1 JSON builder + view integration
-- [turbo.cr](https://github.com/OrelSokolov/turbo.cr) — Hotwire Turbo layer, speaks the Rails Turbo protocol
+- [turbo.cr](https://github.com/OrelSokolov/turbo.cr) [![CI](https://github.com/OrelSokolov/turbo.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/turbo.cr/actions/workflows/ci.yml) — Hotwire Turbo layer, speaks the Rails Turbo protocol
 - [live_view.cr](https://github.com/OrelSokolov/live_view.cr) — Phoenix LiveView layer
 
 ## 📦 carat — package manager for Crystal
@@ -43,7 +43,7 @@ libraries, GUI experiments and desktop tooling.
 
 ## 🤖 AI Agents
 
-- [h2code](https://github.com/byOrlov/h2code) — lightweight coding agent written in Crystal
+- [h2code](https://github.com/byOrlov/h2code) [![CI](https://github.com/ByOrlov/H2Code/actions/workflows/ci.yml/badge.svg)](https://github.com/ByOrlov/H2Code/actions/workflows/ci.yml) — lightweight coding agent written in Crystal
 - [h2voice](https://github.com/OrelSokolov/h2voice) — Audio To Text converter (see [h2code.dev](https://h2code.dev))
 - [action_mcp.cr](https://github.com/OrelSokolov/action_mcp.cr) / [active_agent.cr](https://github.com/OrelSokolov/active_agent.cr) — MCP and agent layers of CRails
 
@@ -74,13 +74,13 @@ libraries, GUI experiments and desktop tooling.
 ## 🔗 FFI: other languages from Crystal
 
 - [pycall.cr](https://github.com/OrelSokolov/pycall.cr) [![CI](https://github.com/OrelSokolov/pycall.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/pycall.cr/actions/workflows/ci.yml) — CPython from Crystal over libpython (port of the pycall gem)
-- [rubycall.cr](https://github.com/OrelSokolov/rubycall.cr) — MRI Ruby from Crystal over libruby
+- [rubycall.cr](https://github.com/OrelSokolov/rubycall.cr) [![CI](https://github.com/OrelSokolov/rubycall.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rubycall.cr/actions/workflows/ci.yml) — MRI Ruby from Crystal over libruby
 - [rcall.cr](https://github.com/OrelSokolov/rcall.cr) — R from Crystal over libR (design stage)
 
 ## 📚 Ports of C libraries & formats
 
 - [freetype.cr](https://github.com/OrelSokolov/freetype.cr) [![CI](https://github.com/OrelSokolov/freetype.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/freetype.cr/actions/workflows/ci.yml) — font rendering layer
-- [nanosvg.cr](https://github.com/OrelSokolov/nanosvg.cr) — 1:1 port of nanosvg
+- [nanosvg.cr](https://github.com/OrelSokolov/nanosvg.cr) [![CI](https://github.com/OrelSokolov/nanosvg.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/nanosvg.cr/actions/workflows/ci.yml) — 1:1 port of nanosvg
 - [brotli.cr](https://github.com/OrelSokolov/brotli.cr) — Brotli compressor for WOFF font rendering
 - [mathjax.cr](https://github.com/OrelSokolov/mathjax.cr) [![CI](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml) — LaTeX math → SVG rendering
 
