@@ -106,7 +106,7 @@ libraries, GUI experiments and desktop tooling.
 - [kodkod](https://github.com/OrelSokolov/kodkod) [![Build](https://github.com/OrelSokolov/kodkod/actions/workflows/build.yml/badge.svg)](https://github.com/OrelSokolov/kodkod/actions/workflows/build.yml) — tiny GUI code editor with syntax highlight, Windows, Mac, Linux
 - [mdview](https://github.com/OrelSokolov/mdview) — GUI Markdown viewer (Bun + Webview), naive Markdown implementation
 - [sysinfo.cr](https://github.com/OrelSokolov/sysinfo.cr) [![CI](https://github.com/OrelSokolov/sysinfo.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/sysinfo.cr/actions/workflows/ci.yml) — system info for Crystal: RAM, CPU, NETWORK, VRAM
-- [serverx.cr](https://github.com/OrelSokolov/serverx.cr) — high-performance HTTP/1.1 web server in Crystal, designed on nginx ideas with ZeroCopy
+- [serverx.cr](https://github.com/OrelSokolov/serverx.cr) [![CI](https://github.com/OrelSokolov/serverx.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/serverx.cr/actions/workflows/ci.yml) — high-performance HTTP/1.1 web server in Crystal, designed on nginx ideas with ZeroCopy
 - [cedar-folder-size-analyzer](https://github.com/OrelSokolov/cedar-folder-size-analyzer) — folder size analyzer for Windows & Ubuntu (Rust)
 - [bitlocker-detector](https://github.com/OrelSokolov/bitlocker-detector) — detect BitLocker sections on HDD/SSD (Rust), experimental
 - [deepseek-history-viewer](https://github.com/OrelSokolov/deepseek-history-viewer) — viewer & search over DeepSeek chat history (Rust); a handy 2025 utility for browsing AI conversations and a hobby project
