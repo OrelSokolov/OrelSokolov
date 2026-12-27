@@ -56,7 +56,7 @@ libraries, GUI experiments and desktop tooling.
 
 **Auth & authorization**
 
-- [devise.cr](https://github.com/OrelSokolov/devise.cr) — Devise 4.9.4: all model modules, controllers/routes, mailer, OmniAuth, JWT
+- [devise.cr](https://github.com/OrelSokolov/devise.cr) [![CI](https://github.com/OrelSokolov/devise.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/devise.cr/actions/workflows/ci.yml) — Devise 4.9.4: all model modules, controllers/routes, mailer, OmniAuth, JWT
 - [devise_i18n.cr](https://github.com/OrelSokolov/devise_i18n.cr) [![CI](https://github.com/OrelSokolov/devise_i18n.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/devise_i18n.cr/actions/workflows/ci.yml) — devise-i18n 1.16.1: 73 community locales
 - [cancancan.cr](https://github.com/OrelSokolov/cancancan.cr) [![CI](https://github.com/OrelSokolov/cancancan.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/cancancan.cr/actions/workflows/ci.yml) — CanCanCan 3.6.1 abilities + `accessible_by` scope extraction
 - [rolify.cr](https://github.com/OrelSokolov/rolify.cr) [![CI](https://github.com/OrelSokolov/rolify.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rolify.cr/actions/workflows/ci.yml) — rolify 6.0.1 role management
