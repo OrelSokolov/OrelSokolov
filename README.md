@@ -31,7 +31,7 @@ libraries, GUI experiments and desktop tooling.
 - [action_cable.cr](https://github.com/OrelSokolov/action_cable.cr) [![CI](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_cable.cr/actions/workflows/ci.yml) — ActionCable port
 - [action_mailbox.cr](https://github.com/OrelSokolov/action_mailbox.cr) [![CI](https://github.com/OrelSokolov/action_mailbox.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_mailbox.cr/actions/workflows/ci.yml) — ActionMailbox port
 - [action_text.cr](https://github.com/OrelSokolov/action_text.cr) [![CI](https://github.com/OrelSokolov/action_text.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/action_text.cr/actions/workflows/ci.yml) — ActionText 8.1.4: `has_rich_text`, Content pipeline, safe-list sanitizer, `trix-content` render
-- [active_storage.cr](https://github.com/OrelSokolov/active_storage.cr) — ActiveStorage port
+- [active_storage.cr](https://github.com/OrelSokolov/active_storage.cr) [![CI](https://github.com/OrelSokolov/active_storage.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/active_storage.cr/actions/workflows/ci.yml) — ActiveStorage port
 - [active_backup.cr](https://github.com/OrelSokolov/active_backup.cr) [![CI](https://github.com/OrelSokolov/active_backup.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/active_backup.cr/actions/workflows/ci.yml) — backup layer for the stack
 - [importmap.cr](https://github.com/OrelSokolov/importmap.cr) [![CI](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/importmap.cr/actions/workflows/ci.yml) — importmap-rails 2.2.3 (pin DSL + tag helpers)
 - [jbuilder.cr](https://github.com/OrelSokolov/jbuilder.cr) [![CI](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/jbuilder.cr/actions/workflows/ci.yml) — jbuilder 2.14.1 JSON builder + view integration
@@ -69,7 +69,7 @@ libraries, GUI experiments and desktop tooling.
 **More Rails-ecosystem gems**
 
 - [rails_settings_cached.cr](https://github.com/OrelSokolov/rails_settings_cached.cr) [![CI](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml) [![Release](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/release.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/release.yml) — rails-settings-cached 2.9.5 (Psych-compatible YAML storage)
-- [will_paginate.cr](https://github.com/OrelSokolov/will_paginate.cr) — will_paginate 4.0.1
+- [will_paginate.cr](https://github.com/OrelSokolov/will_paginate.cr) [![CI](https://github.com/OrelSokolov/will_paginate.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/will_paginate.cr/actions/workflows/ci.yml) — will_paginate 4.0.1
 - [counted](https://github.com/OrelSokolov/counted) — fast PostgreSQL COUNT for Ruby on Rails on big tables
 
 ## 🔗 FFI: other languages from Crystal
