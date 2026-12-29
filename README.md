@@ -82,7 +82,7 @@ libraries, GUI experiments and desktop tooling.
 
 - [freetype.cr](https://github.com/OrelSokolov/freetype.cr) [![CI](https://github.com/OrelSokolov/freetype.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/freetype.cr/actions/workflows/ci.yml) — font rendering layer
 - [nanosvg.cr](https://github.com/OrelSokolov/nanosvg.cr) [![CI](https://github.com/OrelSokolov/nanosvg.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/nanosvg.cr/actions/workflows/ci.yml) — 1:1 port of nanosvg
-- [brotli.cr](https://github.com/OrelSokolov/brotli.cr) — Brotli compressor for WOFF font rendering
+- [brotli.cr](https://github.com/OrelSokolov/brotli.cr) [![CI](https://github.com/OrelSokolov/brotli.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/brotli.cr/actions/workflows/ci.yml) — Brotli compressor for WOFF font rendering
 - [mathjax.cr](https://github.com/OrelSokolov/mathjax.cr) [![CI](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml) — LaTeX math → SVG rendering
 
 ## 💎 Ruby gem ports & bridges beyond Rails
