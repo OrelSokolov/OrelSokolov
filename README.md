@@ -88,7 +88,7 @@ libraries, GUI experiments and desktop tooling.
 ## 💎 Ruby gem ports & bridges beyond Rails
 
 - [highlight.cr](https://github.com/OrelSokolov/highlight.cr) [![CI](https://github.com/OrelSokolov/highlight.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/highlight.cr/actions/workflows/ci.yml) — highlight.js 11.12.0, byte-identical HTML output
-- [rqrcode.cr](https://github.com/OrelSokolov/rqrcode.cr) — rqrcode 2.2.0: QR encoding + HTML/ANSI/SVG/PNG
+- [rqrcode.cr](https://github.com/OrelSokolov/rqrcode.cr) [![CI](https://github.com/OrelSokolov/rqrcode.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rqrcode.cr/actions/workflows/ci.yml) — rqrcode 2.2.0: QR encoding + HTML/ANSI/SVG/PNG
 - [net_ssh.cr](https://github.com/OrelSokolov/net_ssh.cr) [![CI](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/ci.yml) [![Release](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/release.yml/badge.svg)](https://github.com/OrelSokolov/net_ssh.cr/actions/workflows/release.yml) — net-ssh 7.3 API over libssh2 + sshkey + bcrypt_pbkdf
 - [tron.cr](https://github.com/OrelSokolov/tron.cr) [![CI](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/tron.cr/actions/workflows/ci.yml) — tron.rb 1.2.4: TRON crypto core, TronGrid client, Solidity ABI, protobuf
 - [os.cr](https://github.com/OrelSokolov/os) — port of the Ruby `os` gem (same API)
