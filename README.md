@@ -64,7 +64,7 @@ libraries, GUI experiments and desktop tooling.
 **Testing**
 
 - [factory_bot.cr](https://github.com/OrelSokolov/factory_bot.cr) [![CI](https://github.com/OrelSokolov/factory_bot.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/factory_bot.cr/actions/workflows/ci.yml) — factory_bot 6.5.6 fixtures
-- [capybara.cr](https://github.com/OrelSokolov/capybara.cr) — Capybara 3.40 system testing on a homegrown CDP client
+- [capybara.cr](https://github.com/OrelSokolov/capybara.cr) [![CI](https://github.com/OrelSokolov/capybara.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/capybara.cr/actions/workflows/ci.yml) — Capybara 3.40 system testing on a homegrown CDP client
 
 **More Rails-ecosystem gems**
 
