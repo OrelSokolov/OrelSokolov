@@ -52,7 +52,7 @@ libraries, GUI experiments and desktop tooling.
 
 - [kiq.cr](https://github.com/OrelSokolov/kiq.cr) [![CI](https://github.com/OrelSokolov/kiq.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/kiq.cr/actions/workflows/ci.yml) — Sidekiq 8.1.7 port with batches and DAG pipelines
 - [sidekiq_dags.cr](https://github.com/OrelSokolov/sidekiq_dags.cr) [![CI](https://github.com/OrelSokolov/sidekiq_dags.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/sidekiq_dags.cr/actions/workflows/ci.yml) — sidekiq-dags port (batches + DAG pipelines, SVG visualizer)
-- [active_job.cr](https://github.com/OrelSokolov/active_job.cr) — ActiveJob port with a solid_queue-style PG queue and Redis adapter
+- [active_job.cr](https://github.com/OrelSokolov/active_job.cr) [![CI](https://github.com/OrelSokolov/active_job.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/active_job.cr/actions/workflows/ci.yml) — ActiveJob port with a solid_queue-style PG queue and Redis adapter
 
 **Auth & authorization**
 
