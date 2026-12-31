@@ -69,6 +69,7 @@ libraries, GUI experiments and desktop tooling.
 **More Rails-ecosystem gems**
 
 - [rails_settings_cached.cr](https://github.com/OrelSokolov/rails_settings_cached.cr) [![CI](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/ci.yml) [![Release](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/release.yml/badge.svg)](https://github.com/OrelSokolov/rails_settings_cached.cr/actions/workflows/release.yml) — rails-settings-cached 2.9.5 (Psych-compatible YAML storage)
+- [aasm.cr](https://github.com/OrelSokolov/aasm.cr) [![CI](https://github.com/OrelSokolov/aasm.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/aasm.cr/actions/workflows/ci.yml) [![Release](https://github.com/OrelSokolov/aasm.cr/actions/workflows/release.yml/badge.svg)](https://github.com/OrelSokolov/aasm.cr/actions/workflows/release.yml) — AASM 6.0.0: state machines for plain objects (states, events, guards, full callback chain, multiple machines, inheritance, namespaces), oracle-verified
 - [will_paginate.cr](https://github.com/OrelSokolov/will_paginate.cr) [![CI](https://github.com/OrelSokolov/will_paginate.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/will_paginate.cr/actions/workflows/ci.yml) — will_paginate 4.0.1
 - [counted](https://github.com/OrelSokolov/counted) — fast PostgreSQL COUNT for Ruby on Rails on big tables
 
