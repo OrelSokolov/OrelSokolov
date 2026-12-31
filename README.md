@@ -84,6 +84,7 @@ libraries, GUI experiments and desktop tooling.
 - [nanosvg.cr](https://github.com/OrelSokolov/nanosvg.cr) [![CI](https://github.com/OrelSokolov/nanosvg.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/nanosvg.cr/actions/workflows/ci.yml) — 1:1 port of nanosvg
 - [brotli.cr](https://github.com/OrelSokolov/brotli.cr) [![CI](https://github.com/OrelSokolov/brotli.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/brotli.cr/actions/workflows/ci.yml) — Brotli compressor for WOFF font rendering
 - [mathjax.cr](https://github.com/OrelSokolov/mathjax.cr) [![CI](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/mathjax.cr/actions/workflows/ci.yml) — LaTeX math → SVG rendering
+- [git.cr](https://github.com/OrelSokolov/git.cr) [![CI](https://github.com/OrelSokolov/git.cr/actions/workflows/ci.yml/badge.svg)](https://github.com/OrelSokolov/git.cr/actions/workflows/ci.yml) — libgit2 2.x bindings: push/pull/merge/diff, patch files — pure API calls, no git CLI
 
 ## 💎 Ruby gem ports & bridges beyond Rails
 
